@@ -1,0 +1,20 @@
+[
+  {
+    "id": "user-001",
+    "name": "Alex Chen",
+    "email": "alex@kanban.dev",
+    "avatarColor": "#6366f1"
+  },
+  {
+    "id": "user-002",
+    "name": "Sofia Rivera",
+    "email": "sofia@kanban.dev",
+    "avatarColor": "#ec4899"
+  },
+  {
+    "id": "user-003",
+    "name": "Marcus Kim",
+    "email": "marcus@kanban.dev",
+    "avatarColor": "#10b981"
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "id": "task-003",
+    "title": "Design authentication flow",
+    "description": "Create wireframes and user flows for login, registration, and password reset.",
+    "boardId": "board-001",
+    "columnId": "col-002",
+    "order": 0,
+    "priority": "high",
+    "labels": [
+      "design",
+      "auth"
+    ],
+    "assigneeIds": [
+      "user-002"
+    ],
+    "dueDate": "2025-05-25T00:00:00Z",
+    "checklistItems": [
+      {
+        "id": "cl-004",
+        "text": "Wireframe login screen",
+        "isCompleted": true
+      },
+      {
+        "id": "cl-005",
+        "text": "Wireframe registration screen",
+        "isCompleted": true
+      },
+      {
+        "id": "cl-006",
+        "text": "Wireframe password reset",
+        "isCompleted": true
+      }
+    ],
+    "attachments": [],
+    "comments": [],
+    "createdAt": "2025-01-13T08:00:00Z",
+    "updatedAt": "2026-05-05T19:00:49.090Z"
+  },
+  {
+    "id": "task-004",
+    "title": "Implement user onboarding",
+    "description": "Build multi-step onboarding wizard with profile setup and tutorial tooltips.",
+    "boardId": "board-001",
+    "columnId": "col-002",
+    "order": 0,
+    "priority": "high",
+    "labels": [
+      "frontend",
+      "ux"
+    ],
+    "assigneeIds": [
+      "user-001",
+      "user-002"
+    ],
+    "dueDate": "2025-06-10T00:00:00.000Z",
+    "checklistItems": [],
+    "attachments": [],
+    "comments": [],
+    "createdAt": "2025-01-14T08:00:00Z",
+    "updatedAt": "2026-05-05T19:00:59.392Z"
+  },
+  {
+    "id": "task-007",
+    "title": "Write API documentation",
+    "description": "Document all REST endpoints using OpenAPI spec and publish to developer portal.",
+    "boardId": "board-001",
+    "columnId": "col-004",
+    "order": 1,
+    "priority": "low",
+    "labels": [
+      "docs"
+    ],
+    "assigneeIds": [
+      "user-003"
+    ],
+    "dueDate": null,
+    "checklistItems": [],
+    "attachments": [],
+    "comments": [],
+    "createdAt": "2025-01-17T08:00:00Z",
+    "updatedAt": "2026-05-05T19:00:53.798Z"
+  },
+  {
+    "id": "task-008",
+    "title": "Homepage hero section",
+    "description": "Design and implement the hero section with animated headline and CTA buttons.",
+    "boardId": "board-002",
+    "columnId": "col-005",
+    "order": 0,
+    "priority": "high",
+    "labels": [
+      "design",
+      "frontend"
+    ],
+    "assigneeIds": [
+      "user-002"
+    ],
+    "dueDate": "2025-06-05T00:00:00Z",
+    "checklistItems": [],
+    "attachments": [],
+    "comments": [],
+    "createdAt": "2025-02-02T09:00:00Z",
+    "updatedAt": "2026-05-05T18:50:56.049Z"
+  },
+  {
+    "id": "task-009",
+    "title": "Navigation redesign",
+    "description": "Redesign the top nav with mega-menu, search bar, and mobile responsive drawer.",
+    "boardId": "board-002",
+    "columnId": "col-006",
+    "order": 0,
+    "priority": "medium",
+    "labels": [
+      "design",
+      "frontend"
+    ],
+    "assigneeIds": [
+      "user-001",
+      "user-002"
+    ],
+    "dueDate": "2025-05-28T00:00:00Z",
+    "checklistItems": [
+      {
+        "id": "cl-010",
+        "text": "Desktop layout",
+        "isCompleted": true
+      },
+      {
+        "id": "cl-011",
+        "text": "Mobile drawer",
+        "isCompleted": false
+      }
+    ],
+    "attachments": [],
+    "comments": [],
+    "createdAt": "2025-02-03T09:00:00Z",
+    "updatedAt": "2026-05-05T18:51:53.986Z"
+  },
+  {
+    "id": "task-010",
+    "title": "Performance audit",
+    "description": "Run Lighthouse audit and fix all issues to achieve 90+ score across all metrics.",
+    "boardId": "board-002",
+    "columnId": "col-007",
+    "order": 0,
+    "priority": "urgent",
+    "labels": [
+      "performance"
+    ],
+    "assigneeIds": [
+      "user-001"
+    ],
+    "dueDate": "2025-05-08T00:00:00Z",
+    "checklistItems": [],
+    "attachments": [],
+    "comments": [],
+    "createdAt": "2025-02-04T09:00:00Z",
+    "updatedAt": "2025-02-04T09:00:00Z"
+  },
+  {
+    "id": "task-005",
+    "title": "Build dashboard analytics",
+    "description": "Implement charts and KPI widgets on the main dashboard using a charting library.",
+    "boardId": "board-001",
+    "columnId": "col-003",
+    "order": 0,
+    "priority": "urgent",
+    "labels": [
+      "frontend",
+      "analytics"
+    ],
+    "assigneeIds": [
+      "user-001"
+    ],
+    "dueDate": "2025-05-10T00:00:00Z",
+    "checklistItems": [
+      {
+        "id": "cl-007",
+        "text": "Add bar chart",
+        "isCompleted": true
+      },
+      {
+        "id": "cl-008",
+        "text": "Add line chart",
+        "isCompleted": false
+      },
+      {
+        "id": "cl-009",
+        "text": "Add KPI widgets",
+        "isCompleted": false
+      }
+    ],
+    "attachments": [],
+    "comments": [
+      {
+        "id": "cm-001",
+        "taskId": "task-005",
+        "userId": "user-002",
+        "text": "Let's use Recharts for consistency.",
+        "createdAt": "2025-04-01T10:00:00Z"
+      }
+    ],
+    "createdAt": "2025-01-15T08:00:00Z",
+    "updatedAt": "2025-04-01T10:00:00Z"
+  },
+  {
+    "id": "task-001",
+    "title": "Define MVP feature scope",
+    "description": "List out all features required for the MVP launch. Align with stakeholders on priorities.",
+    "boardId": "board-001",
+    "columnId": "col-001",
+    "order": 0,
+    "priority": "medium",
+    "labels": [
+      "planning",
+      "strategy"
+    ],
+    "assigneeIds": [
+      "user-001"
+    ],
+    "dueDate": "2025-06-01T00:00:00.000Z",
+    "checklistItems": [
+      {
+        "id": "cl-001",
+        "text": "Interview stakeholders",
+        "isCompleted": true
+      },
+      {
+        "id": "cl-002",
+        "text": "Draft feature list",
+        "isCompleted": false
+      },
+      {
+        "id": "cl-003",
+        "text": "Get sign-off",
+        "isCompleted": false
+      }
+    ],
+    "attachments": [],
+    "comments": [],
+    "createdAt": "2025-01-11T08:00:00Z",
+    "updatedAt": "2026-05-05T19:00:18.622Z"
+  },
+  {
+    "id": "task-1778007638086-tyj7",
+    "title": "Fetch",
+    "description": "",
+    "boardId": "board-001",
+    "columnId": "col-001",
+    "order": 1,
+    "priority": "urgent",
+    "labels": [],
+    "assigneeIds": [],
+    "dueDate": null,
+    "checklistItems": [],
+    "attachments": [],
+    "comments": [],
+    "createdAt": "2026-05-05T19:00:38.086Z",
+    "updatedAt": "2026-05-05T19:00:38.086Z"
+  }
+]

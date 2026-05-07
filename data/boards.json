@@ -1,0 +1,48 @@
+[
+  {
+    "id": "board-001",
+    "title": "Product Roadmap",
+    "color": "#6366f1",
+    "columnIds": [
+      "col-001",
+      "col-002",
+      "col-003",
+      "col-004"
+    ],
+    "memberIds": [
+      "user-001",
+      "user-002",
+      "user-003"
+    ],
+    "createdAt": "2025-01-10T08:00:00Z",
+    "updatedAt": "2025-01-10T08:00:00Z"
+  },
+  {
+    "id": "board-002",
+    "title": "Website Redesign",
+    "color": "#ec4899",
+    "columnIds": [
+      "col-005",
+      "col-006",
+      "col-007",
+      "col-008"
+    ],
+    "memberIds": [
+      "user-001",
+      "user-002"
+    ],
+    "createdAt": "2025-02-01T09:00:00Z",
+    "updatedAt": "2025-02-01T09:00:00Z"
+  },
+  {
+    "id": "board-1778007673207-j4s0",
+    "title": "Fetch",
+    "color": "#ec4899",
+    "columnIds": [
+      "col-1778007680901-z4bf"
+    ],
+    "memberIds": [],
+    "createdAt": "2026-05-05T19:01:13.207Z",
+    "updatedAt": "2026-05-05T19:01:20.901Z"
+  }
+]

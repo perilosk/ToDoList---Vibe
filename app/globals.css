@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* 1. Add this reference line so Tailwind can "see" its own utilities for @apply */
+@reference "tailwindcss";
+
+@layer base {
+  :root {
+    --background: #020617;
+    /* slate-950 */
+    --foreground: #f8fafc;
+    /* slate-50 */
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Custom utilities */
+/* 2. Ensure this stays below the @import and @reference lines */
+.glass {
+  @apply bg-slate-900/60 backdrop-blur-md border border-white/10;
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "col-001",
+    "title": "Backlog",
+    "boardId": "board-001",
+    "color": "#94a3b8",
+    "order": 0,
+    "createdAt": "2025-01-10T08:00:00Z",
+    "updatedAt": "2025-01-10T08:00:00Z"
+  },
+  {
+    "id": "col-002",
+    "title": "To Do",
+    "boardId": "board-001",
+    "color": "#60a5fa",
+    "order": 1,
+    "createdAt": "2025-01-10T08:00:00Z",
+    "updatedAt": "2025-01-10T08:00:00Z"
+  },
+  {
+    "id": "col-003",
+    "title": "In Progress",
+    "boardId": "board-001",
+    "color": "#f59e0b",
+    "order": 2,
+    "createdAt": "2025-01-10T08:00:00Z",
+    "updatedAt": "2025-01-10T08:00:00Z"
+  },
+  {
+    "id": "col-004",
+    "title": "Done",
+    "boardId": "board-001",
+    "color": "#22c55e",
+    "order": 3,
+    "createdAt": "2025-01-10T08:00:00Z",
+    "updatedAt": "2025-01-10T08:00:00Z"
+  },
+  {
+    "id": "col-005",
+    "title": "Backlog",
+    "boardId": "board-002",
+    "color": "#94a3b8",
+    "order": 0,
+    "createdAt": "2025-02-01T09:00:00Z",
+    "updatedAt": "2025-02-01T09:00:00Z"
+  },
+  {
+    "id": "col-006",
+    "title": "To Do",
+    "boardId": "board-002",
+    "color": "#60a5fa",
+    "order": 1,
+    "createdAt": "2025-02-01T09:00:00Z",
+    "updatedAt": "2025-02-01T09:00:00Z"
+  },
+  {
+    "id": "col-007",
+    "title": "In Progress",
+    "boardId": "board-002",
+    "color": "#f59e0b",
+    "order": 2,
+    "createdAt": "2025-02-01T09:00:00Z",
+    "updatedAt": "2025-02-01T09:00:00Z"
+  },
+  {
+    "id": "col-008",
+    "title": "Done",
+    "boardId": "board-002",
+    "color": "#22c55e",
+    "order": 3,
+    "createdAt": "2025-02-01T09:00:00Z",
+    "updatedAt": "2025-02-01T09:00:00Z"
+  },
+  {
+    "id": "col-1778007680901-z4bf",
+    "title": "To do",
+    "boardId": "board-1778007673207-j4s0",
+    "color": "#06b6d4",
+    "order": 0,
+    "createdAt": "2026-05-05T19:01:20.901Z",
+    "updatedAt": "2026-05-05T19:01:20.901Z"
+  }
+]
